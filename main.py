@@ -41,6 +41,7 @@ def postularse(egresados, vacantes):
     else:
         egresados[nombre].append(vacante)
         print("Postulación exitosa a:", vacante)
+        print("buena suerte en tu proceso de seleccion.")
 
 
 def ver_postulaciones(egresados):
